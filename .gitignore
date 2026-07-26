@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.monid/
+video/output/*
+!video/output/.gitkeep
+*.mp4
+*.mov
+*.webm
